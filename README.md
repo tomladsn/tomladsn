@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 JavaScript Developer | NLP & CLI Enthusiast<br><br>I build modern applications with a focus on the JavaScript ecosystem. My current passion project involves bridging the gap between human language and the command line.<br><br>🛠 Stack: JavaScript, Node.js, and private-sector project development.<br><br>💡 Innovation: Currently developing a tool to leverage Natural Language for CLI software.<br><br>✉️ Let’s Connect: I'm always looking to contribute to forward-thinking projects in the NLP and automation space.
+🚀 JavaScript Developer | NLP & CLI Enthusiast<br><br>I build modern applications with a focus on the JavaScript ecosystem. My current passion project involves bridging the gap between human language and the command line.<br><br>🛠 Stack: JavaScript, Node.js, and private-sector project development.<br><br>💡 Innovation: Currently developing a tool to leverage Natural Language for CLI software.<br><br>✉️ Let’s Connect: I'm always looking to contribute to projects in .
 
 
 ## 🌐 Socials:
